@@ -5,25 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9ff086e4-136b-452c-b9e2-65ad6d617e64" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Voxtek/angel_dust.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/carmilla.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/homepage.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/ryan_message.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/sir_pentious.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/velvette.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/command_line/commands.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part10/an_iterable_shopping_list.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part10/money.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part10/secret_magic_potion.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part10/simple_date.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/learning_code.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/learning_code.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voxtek/baxter.html" beforeDir="false" afterPath="$PROJECT_DIR$/Voxtek/baxter.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voxtek/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Voxtek/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voxtek/lucifer.html" beforeDir="false" afterPath="$PROJECT_DIR$/Voxtek/lucifer.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voxtek/vox.html" beforeDir="false" afterPath="$PROJECT_DIR$/Voxtek/vox.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/command_line/commands.md" beforeDir="false" afterPath="$PROJECT_DIR$/command_line/commands.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,7 +44,7 @@
     &quot;Python.simple_date.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;more-python-part-10&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;unix-essential&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -92,7 +75,9 @@
       <workItem from="1764171042693" duration="1488000" />
       <workItem from="1764234071794" duration="10404000" />
       <workItem from="1764321862672" duration="592000" />
-      <workItem from="1764496917312" duration="1239000" />
+      <workItem from="1764496917312" duration="1509000" />
+      <workItem from="1764581018746" duration="2354000" />
+      <workItem from="1764591998951" duration="721000" />
     </task>
     <servers />
   </component>
