@@ -89,4 +89,18 @@ def word_searching_and_adding():
             print("Bye!")
             break
 
-word_searching_and_adding()
+#word_searching_and_adding()
+
+def add(num):
+    return num + 1
+
+def subtract(num):
+    return num -1
+
+def multiply(num):
+    return num * 2
+
+
+
+print(multiply(subtract(add(3))))
+
