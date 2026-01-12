@@ -5,62 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9ff086e4-136b-452c-b9e2-65ad6d617e64" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Lessons/quiz_builder_project/answers_and_questions.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lessons/quiz_builder_project/quiz_builder.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/my_personal_projects/suika_game.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scrimba_python/calculator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scrimba_python/coffee_order.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scrimba_python/guessing_game.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scrimba_python/loyalty_points.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scrimba_python/party_invites.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scrimba_python/phone_number.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/stars/homepage.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week1/lesson1.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week1/testing.str" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week10/stupid_flowchart_question.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week10/using_only_ai_for_hotel_booking_system.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week12/student_scores.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week12/zoo.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week12/zoo_bookings_hw.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week2/lesson2.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week2/project1.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week3/starter.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week4/dictionaries_further_learning.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week4/test_my_work.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week4/test_original_work.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week5/loop.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week5/making_functions.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week6/debugging/debugging1.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week6/debugging/debugging2.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week6/debugging/debugging3.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week6/project1.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week6/project1_dic.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week6/quiz.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/Helloooo.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/appending_lists.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/atm_sim.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/balance.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/electric_vehicles.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/is_anyone_there.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/lesson7_example" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/main.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/personal_test_of_matplotlib.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/simple_code_with_comments.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/student_test_scores.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/user_selecting_a_car.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week7/using_with_open.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/calculator_basic.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/debugging_calculator.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/debugging_stuff.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/debuggingpt2.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/format_checking.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/keeping_data.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/lists_of_flights.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/reading_file.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/reading_writing_and_appending.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lessons/week9/using_try_and_except.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/part6/dictionary_stored_in_a_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/part6/dictionary_stored_in_a_file.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -90,45 +35,45 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.calculator.executor&quot;: &quot;Run&quot;,
-    &quot;Python.checking_for_names.executor&quot;: &quot;Run&quot;,
-    &quot;Python.coffee_order.executor&quot;: &quot;Run&quot;,
-    &quot;Python.colours.executor&quot;: &quot;Run&quot;,
-    &quot;Python.dictionary_stored_in_a_file.executor&quot;: &quot;Run&quot;,
-    &quot;Python.guessing_game.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ib.executor&quot;: &quot;Run&quot;,
-    &quot;Python.modulsrisation_calculator.executor&quot;: &quot;Run&quot;,
-    &quot;Python.party_invites.executor&quot;: &quot;Run&quot;,
-    &quot;Python.phone_number.executor&quot;: &quot;Run&quot;,
-    &quot;Python.quiz_builder.executor&quot;: &quot;Run&quot;,
-    &quot;Python.secret_magic_potion.executor&quot;: &quot;Run&quot;,
-    &quot;Python.simple_date.executor&quot;: &quot;Run&quot;,
-    &quot;Python.student_scores.executor&quot;: &quot;Run&quot;,
-    &quot;Python.suika_game.executor&quot;: &quot;Run&quot;,
-    &quot;Python.zoo_bookings_hw.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;programming-in-college&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.calculator.executor": "Run",
+    "Python.checking_for_names.executor": "Run",
+    "Python.coffee_order.executor": "Run",
+    "Python.colours.executor": "Run",
+    "Python.dictionary_stored_in_a_file.executor": "Run",
+    "Python.guessing_game.executor": "Run",
+    "Python.ib.executor": "Run",
+    "Python.modulsrisation_calculator.executor": "Run",
+    "Python.party_invites.executor": "Run",
+    "Python.phone_number.executor": "Run",
+    "Python.quiz_builder.executor": "Run",
+    "Python.secret_magic_potion.executor": "Run",
+    "Python.simple_date.executor": "Run",
+    "Python.student_scores.executor": "Run",
+    "Python.suika_game.executor": "Run",
+    "Python.zoo_bookings_hw.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "css-learning",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-PY-252.26830.99" />
-        <option value="bundled-python-sdk-164cda30dcd9-0af03a5fa574-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26830.99" />
+        <option value="bundled-python-sdk-a5bc9544c897-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.23654.177" />
       </set>
     </attachedChunks>
   </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="9ff086e4-136b-452c-b9e2-65ad6d617e64" name="Changes" comment="" />
