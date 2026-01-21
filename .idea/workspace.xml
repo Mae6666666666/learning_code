@@ -5,25 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9ff086e4-136b-452c-b9e2-65ad6d617e64" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Voxtek/angel_dust.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/carmilla.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/homepage.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/ryan_message.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/sir_pentious.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Voxtek/velvette.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/command_line/commands.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part10/an_iterable_shopping_list.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part10/money.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part10/secret_magic_potion.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part10/simple_date.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/learning_code.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/learning_code.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voxtek/baxter.html" beforeDir="false" afterPath="$PROJECT_DIR$/Voxtek/baxter.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voxtek/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Voxtek/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voxtek/lucifer.html" beforeDir="false" afterPath="$PROJECT_DIR$/Voxtek/lucifer.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voxtek/vox.html" beforeDir="false" afterPath="$PROJECT_DIR$/Voxtek/vox.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,8 +15,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -53,31 +35,45 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.secret_magic_potion.executor&quot;: &quot;Run&quot;,
-    &quot;Python.simple_date.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;more-python-part-10&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.calculator.executor": "Run",
+    "Python.checking_for_names.executor": "Run",
+    "Python.coffee_order.executor": "Run",
+    "Python.colours.executor": "Run",
+    "Python.dictionary_stored_in_a_file.executor": "Run",
+    "Python.guessing_game.executor": "Run",
+    "Python.ib.executor": "Run",
+    "Python.modulsrisation_calculator.executor": "Run",
+    "Python.party_invites.executor": "Run",
+    "Python.phone_number.executor": "Run",
+    "Python.quiz_builder.executor": "Run",
+    "Python.secret_magic_potion.executor": "Run",
+    "Python.simple_date.executor": "Run",
+    "Python.student_scores.executor": "Run",
+    "Python.suika_game.executor": "Run",
+    "Python.zoo_bookings_hw.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "css-learning",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-PY-252.26830.99" />
-        <option value="bundled-python-sdk-164cda30dcd9-0af03a5fa574-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26830.99" />
+        <option value="bundled-python-sdk-a5bc9544c897-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.23654.177" />
       </set>
     </attachedChunks>
   </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="9ff086e4-136b-452c-b9e2-65ad6d617e64" name="Changes" comment="" />
@@ -92,15 +88,51 @@
       <workItem from="1764171042693" duration="1488000" />
       <workItem from="1764234071794" duration="10404000" />
       <workItem from="1764321862672" duration="592000" />
-      <workItem from="1764496917312" duration="1239000" />
+      <workItem from="1764496917312" duration="1509000" />
+      <workItem from="1764581018746" duration="2354000" />
+      <workItem from="1764591998951" duration="721000" />
+      <workItem from="1764666124105" duration="3268000" />
+      <workItem from="1764838862202" duration="16249000" />
+      <workItem from="1764926054125" duration="4520000" />
+      <workItem from="1764939564525" duration="776000" />
+      <workItem from="1765101511165" duration="12441000" />
+      <workItem from="1765270673788" duration="8213000" />
+      <workItem from="1765531805584" duration="1581000" />
+      <workItem from="1765699258156" duration="3835000" />
+      <workItem from="1765792504683" duration="9000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/learning_code$zoo_bookings_hw.coverage" NAME="zoo_bookings_hw Coverage Results" MODIFIED="1764859944636" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Lessons/week12" />
+    <SUITE FILE_PATH="coverage/learning_code$colours.coverage" NAME="colours Coverage Results" MODIFIED="1764936347202" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scrimba_python" />
+    <SUITE FILE_PATH="coverage/learning_code$student_scores.coverage" NAME="student_scores Coverage Results" MODIFIED="1764848013343" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Lessons/week12" />
+    <SUITE FILE_PATH="coverage/learning_code$calculator.coverage" NAME="calculator Coverage Results" MODIFIED="1765197323369" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scrimba_python" />
+    <SUITE FILE_PATH="coverage/learning_code$dictionary_stored_in_a_file.coverage" NAME="dictionary_stored_in_a_file Coverage Results" MODIFIED="1765106066644" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/part6" />
+    <SUITE FILE_PATH="coverage/learning_code$quiz_builder.coverage" NAME="quiz_builder Coverage Results" MODIFIED="1765377283673" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Lessons/quiz_builder_project" />
+    <SUITE FILE_PATH="coverage/learning_code$ib.coverage" NAME="ib Coverage Results" MODIFIED="1764843312641" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Lessons/week12" />
+    <SUITE FILE_PATH="coverage/learning_code$checking_for_names.coverage" NAME="checking_for_names Coverage Results" MODIFIED="1764933635985" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scrimba_python" />
+    <SUITE FILE_PATH="coverage/learning_code$coffee_order.coverage" NAME="coffee_order Coverage Results" MODIFIED="1765199585988" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scrimba_python" />
+    <SUITE FILE_PATH="coverage/learning_code$suika_game.coverage" NAME="suika_game Coverage Results" MODIFIED="1765453871904" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/my_personal_projects" />
     <SUITE FILE_PATH="coverage/learning_code$simple_date.coverage" NAME="simple_date Coverage Results" MODIFIED="1763987829220" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/part10" />
+    <SUITE FILE_PATH="coverage/learning_code$guessing_game.coverage" NAME="guessing_game Coverage Results" MODIFIED="1765198458603" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scrimba_python" />
+    <SUITE FILE_PATH="coverage/learning_code$modulsrisation_calculator.coverage" NAME="modulsrisation_calculator Coverage Results" MODIFIED="1765448238367" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Lessons/week13" />
+    <SUITE FILE_PATH="coverage/learning_code$party_invites.coverage" NAME="party_invites Coverage Results" MODIFIED="1765200393583" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scrimba_python" />
+    <SUITE FILE_PATH="coverage/learning_code$phone_number.coverage" NAME="phone_number Coverage Results" MODIFIED="1765201248258" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scrimba_python" />
     <SUITE FILE_PATH="coverage/learning_code$secret_magic_potion.coverage" NAME="secret_magic_potion Coverage Results" MODIFIED="1763984790210" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/part10" />
   </component>
 </project>
